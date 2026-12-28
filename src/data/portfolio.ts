@@ -50,11 +50,16 @@ export interface ExperienceItem {
 
 export const PROFILE = {
   name: 'CHEN',
+  fullName: '陈日涛 / Ritao Chen',
   roleEn: 'Designer & AI Visual Creator',
   roleZh: '设计师 · AI 影像创作',
   location: 'Milan / Shanghai / Remote',
   availability: 'Available for select projects · 2026',
   email: 'chenritao0902@gmail.com',
+  backgroundZh:
+    '陈日涛（CHEN），视觉设计师与 AI 影像创作者，具备厦门大学嘉庚学院视觉传达专业基础，并于 2025 年进入米兰理工大学（Politecnico di Milano）继续深化视觉与图形转译研究。过往项目覆盖品牌全案、原创字体（52+ 件）、海报画册、系列插画与动态视觉；近两年重点探索 AI 短剧工业化视觉管线（角色/道具一致性资产、分镜关键帧、图生视频、内嵌 UI 动效合成与转码交付）。曾获 2024 米兰设计周全国三等奖，并参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划项目。英语水平达到 TOEFL iBT 100（CEFR C1），可无障碍进行中英文跨团队设计协作。',
+  backgroundEn:
+    'Ritao Chen (CHEN) is a visual designer and AI visual creator trained in Visual Communication at Xiamen University Tan Kah Kee College and continuing Design & Visual Translation studies at Politecnico di Milano (POLIMI, from 2025). His body of work spans brand identity systems, original typography (52+ pieces), posters and editorial layout, commercial illustration, and motion design. Over the past two years, he has focused on end-to-end AI short-drama production pipelines—covering consistent character and prop asset sheets, keyframing, image-to-video generation, in-scene UI motion compositing, and delivery. He received the National 3rd Prize in Typography at Milan Design Week 2024 and contributed to the Metaverse Talents Block Project at Tsinghua University Art & Technology Innozone. Proficient in English (TOEFL iBT 100 / CEFR C1) for bilingual creative collaboration.',
   tagline:
     '专注视觉设计、动态界面与 AI 影像叙事。将传统平面构图、电影光影与生成式工作流结合，创造克制而有记忆点的视觉作品。',
   statement:
@@ -762,7 +767,8 @@ export const EXPERIENCE: ExperienceItem[] = [
     roleEn: 'Independent Designer & AI Visual Creator',
     org: 'CHEN Studio (Freelance)',
     orgEn: 'CHEN Studio (Freelance)',
-    description: '',
+    description:
+      '负责品牌视觉全案、海报版式、插画及 AI 短剧全流程视觉制作，涵盖角色三视图/道具/材质资产库搭建、关键帧构图控制、图生视频、内嵌 UI 动效合成与 FFmpeg 交付。',
   },
   {
     period: '2024.07',
@@ -770,7 +776,8 @@ export const EXPERIENCE: ExperienceItem[] = [
     roleEn: 'Project Member — Metaverse Talents Block Project',
     org: '清华大学美术学院艺术科技创新基地（编号 YKTB2024139）',
     orgEn: 'Tsinghua University Art & Technology Innozone (ID: YKTB2024139)',
-    description: '',
+    description:
+      '参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划，协作完成《数字星空下的创新科普》相关内容与视觉输出。',
     certificateImage: '/works/certificates/tsinghua-metaverse-2024.jpg',
   },
 ];
@@ -782,7 +789,8 @@ export const AWARDS: ExperienceItem[] = [
     roleEn: 'Milan Design Week — Typography, National 3rd Prize',
     org: '中国高校设计学科师生优秀作品展',
     orgEn: 'China Collegiate Design Exhibition',
-    description: '',
+    description:
+      '作品《画栋——字体设计》获 2024 米兰设计周中国高校设计学科师生优秀作品展全国决赛三等奖（非命题赛场 · 图片类）。',
     certificateImage: '/works/certificates/milan-design-week-2024.jpg',
   },
 ];
@@ -794,7 +802,17 @@ export const EDUCATION: ExperienceItem[] = [
     roleEn: 'Design / Visual & Graphic Translation',
     org: '米兰理工大学（POLIMI）',
     orgEn: 'Politecnico di Milano (POLIMI)',
-    description: '',
+    description:
+      '聚焦几何构图、图形转译、摄影构图网格（三分法）、视觉叙事以及建筑与设计史研究。',
+  },
+  {
+    period: '2022 — 2025',
+    role: '视觉传达设计（本科阶段）',
+    roleEn: 'Visual Communication Design (Undergraduate)',
+    org: '厦门大学嘉庚学院',
+    orgEn: 'Xiamen University Tan Kah Kee College',
+    description:
+      '系统修习字体设计、品牌识别与包装全案（《土鸡下山》《明溪淮山》《福安巨峰葡萄》）、版式编排与插画海报创作。',
   },
 ];
 

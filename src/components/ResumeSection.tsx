@@ -51,6 +51,9 @@ export function ResumeSection() {
                       {lang === 'zh' ? item.org : item.orgEn || item.org}
                     </div>
                   )}
+                  {item.description && (
+                    <p className="timeline-desc">{item.description}</p>
+                  )}
                   {item.certificateImage && (
                     <a
                       href={item.certificateImage}
@@ -85,6 +88,9 @@ export function ResumeSection() {
                     <div className="timeline-org">
                       {lang === 'zh' ? item.org : item.orgEn || item.org}
                     </div>
+                  )}
+                  {item.description && (
+                    <p className="timeline-desc">{item.description}</p>
                   )}
                   {item.certificateImage && (
                     <a
@@ -143,6 +149,9 @@ export function ResumeSection() {
                     <div className="timeline-org">
                       {lang === 'zh' ? item.org : item.orgEn || item.org}
                     </div>
+                  )}
+                  {item.description && (
+                    <p className="timeline-desc">{item.description}</p>
                   )}
                   {item.certificateImage && (
                     <a

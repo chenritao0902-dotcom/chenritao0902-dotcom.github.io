@@ -9,7 +9,7 @@ interface AboutContactProps {
 
 export function AboutContact({ onCopyEmail }: AboutContactProps) {
   const [copied, setCopied] = useState(false);
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   const handleCopy = async () => {
     try {
@@ -36,6 +36,12 @@ export function AboutContact({ onCopyEmail }: AboutContactProps) {
               {t('关于与联系', 'About & Contact')}
             </div>
             <div id="contact">
+              <div className="resume-group-label" style={{ marginBottom: 12, color: '#797979' }}>
+                {PROFILE.fullName} · {PROFILE.location}
+              </div>
+              <p className="about-sub" style={{ maxWidth: 740, color: '#2b2b2b', fontSize: 15, lineHeight: 1.8 }}>
+                {lang === 'zh' ? PROFILE.backgroundZh : PROFILE.backgroundEn}
+              </p>
               <div className="contact-actions">
                 <a href={`mailto:${PROFILE.email}`} className="btn-pill-dark">
                   <Mail size={14} />
