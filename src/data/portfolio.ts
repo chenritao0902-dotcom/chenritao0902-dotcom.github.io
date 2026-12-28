@@ -57,9 +57,9 @@ export const PROFILE = {
   availability: 'Available for select projects · 2026',
   email: 'chenritao0902@gmail.com',
   backgroundZh:
-    '陈日涛（CHEN），视觉设计师与 AI 影像创作者，具备厦门大学嘉庚学院视觉传达专业基础，并于 2025 年进入米兰理工大学（Politecnico di Milano）继续深化视觉与图形转译研究。过往项目覆盖品牌全案、原创字体（52+ 件）、海报画册、系列插画与动态视觉；近两年重点探索 AI 短剧工业化视觉管线（角色/道具一致性资产、分镜关键帧、图生视频、内嵌 UI 动效合成与转码交付）。曾获 2024 米兰设计周全国三等奖，并参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划项目。英语水平达到 TOEFL iBT 100（CEFR C1），可无障碍进行中英文跨团队设计协作。',
+    '陈日涛（CHEN），视觉设计师与 AI 影像创作者，目前就读于米兰理工大学（Politecnico di Milano）本科，专注于视觉与图形转译、设计构成及影像叙事研究。过往项目覆盖品牌全案、原创字体（52+ 件）、海报画册、系列插画与动态视觉；近两年重点探索 AI 短剧工业化视觉管线（角色/道具一致性资产、分镜关键帧、图生视频、内嵌 UI 动效合成与转码交付）。曾获 2024 米兰设计周全国三等奖，并参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划项目。英语水平达到 TOEFL iBT 100（CEFR C1），可无障碍进行中英文跨团队设计协作。',
   backgroundEn:
-    'Ritao Chen (CHEN) is a visual designer and AI visual creator trained in Visual Communication at Xiamen University Tan Kah Kee College and continuing Design & Visual Translation studies at Politecnico di Milano (POLIMI, from 2025). His body of work spans brand identity systems, original typography (52+ pieces), posters and editorial layout, commercial illustration, and motion design. Over the past two years, he has focused on end-to-end AI short-drama production pipelines—covering consistent character and prop asset sheets, keyframing, image-to-video generation, in-scene UI motion compositing, and delivery. He received the National 3rd Prize in Typography at Milan Design Week 2024 and contributed to the Metaverse Talents Block Project at Tsinghua University Art & Technology Innozone. Proficient in English (TOEFL iBT 100 / CEFR C1) for bilingual creative collaboration.',
+    'Ritao Chen (CHEN) is a visual designer and AI visual creator currently pursuing an undergraduate degree at Politecnico di Milano (POLIMI), focusing on visual & graphic translation, geometric composition, and visual storytelling. His body of work spans brand identity systems, original typography (52+ pieces), posters and editorial layout, commercial illustration, and motion design. Over the past two years, he has focused on end-to-end AI short-drama production pipelines—covering consistent character and prop asset sheets, keyframing, image-to-video generation, in-scene UI motion compositing, and delivery. He received the National 3rd Prize in Typography at Milan Design Week 2024 and contributed to the Metaverse Talents Block Project at Tsinghua University Art & Technology Innozone. Proficient in English (TOEFL iBT 100 / CEFR C1) for bilingual creative collaboration.',
   tagline:
     '专注视觉设计、动态界面与 AI 影像叙事。将传统平面构图、电影光影与生成式工作流结合，创造克制而有记忆点的视觉作品。',
   statement:
@@ -798,21 +798,12 @@ export const AWARDS: ExperienceItem[] = [
 export const EDUCATION: ExperienceItem[] = [
   {
     period: '2025 — Present',
-    role: '设计学 / 视觉与图形转译（Politecnico di Milano）',
-    roleEn: 'Design / Visual & Graphic Translation',
+    role: '设计学 · 本科（Politecnico di Milano）',
+    roleEn: 'B.Sc. in Design (Politecnico di Milano)',
     org: '米兰理工大学（POLIMI）',
     orgEn: 'Politecnico di Milano (POLIMI)',
     description:
       '聚焦几何构图、图形转译、摄影构图网格（三分法）、视觉叙事以及建筑与设计史研究。',
-  },
-  {
-    period: '2022 — 2025',
-    role: '视觉传达设计（本科阶段）',
-    roleEn: 'Visual Communication Design (Undergraduate)',
-    org: '厦门大学嘉庚学院',
-    orgEn: 'Xiamen University Tan Kah Kee College',
-    description:
-      '系统修习字体设计、品牌识别与包装全案（《土鸡下山》《明溪淮山》《福安巨峰葡萄》）、版式编排与插画海报创作。',
   },
 ];
 
