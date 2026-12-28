@@ -57,9 +57,9 @@ export const PROFILE = {
   availability: 'Available for select projects · 2026',
   email: 'chenritao0902@gmail.com',
   backgroundZh:
-    '陈日涛（CHEN），视觉设计师与 AI 影像创作者，目前就读于米兰理工大学（Politecnico di Milano）本科，专注于视觉与图形转译、设计构成及影像叙事研究。过往项目覆盖品牌全案、原创字体（52+ 件）、海报画册、系列插画与动态视觉；近两年重点探索 AI 短剧工业化视觉管线（角色/道具一致性资产、分镜关键帧、图生视频、内嵌 UI 动效合成与转码交付）。曾获 2024 米兰设计周全国三等奖，并参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划项目。英语水平达到 TOEFL iBT 100（CEFR C1），可无障碍进行中英文跨团队设计协作。',
+    '你好，我是陈日涛（CHEN），目前在米兰理工大学读设计学本科。平时很喜欢折腾各种新的 AI 生图、生视频模型（Midjourney、ComfyUI、PixVerse、Genmo、X-tasy 都会混着用），摸清楚每个模型的脾气后再反复调提示词、筛素材，把脑洞真的做成完整作品。到现在已经独立做出来 3 部完整的 AI 短剧剧集，从角色/道具设定、关键帧、图生视频、内嵌 UI 动效到最后剪辑出片都自己走了一遍。设计底子也比较扎实，做过不少品牌、海报、插画和 50 多件字体设计，拿过 2024 米兰设计周字体设计全国三等奖，也参与过清华美院的元宇宙科普项目。英语托福 100（C1），平时看海外内容和远程沟通都很顺手，工作日都可以实习。',
   backgroundEn:
-    'Ritao Chen (CHEN) is a visual designer and AI visual creator currently pursuing an undergraduate degree at Politecnico di Milano (POLIMI), focusing on visual & graphic translation, geometric composition, and visual storytelling. His body of work spans brand identity systems, original typography (52+ pieces), posters and editorial layout, commercial illustration, and motion design. Over the past two years, he has focused on end-to-end AI short-drama production pipelines—covering consistent character and prop asset sheets, keyframing, image-to-video generation, in-scene UI motion compositing, and delivery. He received the National 3rd Prize in Typography at Milan Design Week 2024 and contributed to the Metaverse Talents Block Project at Tsinghua University Art & Technology Innozone. Proficient in English (TOEFL iBT 100 / CEFR C1) for bilingual creative collaboration.',
+    'Hi, I am Ritao Chen (CHEN), an undergraduate design student at Politecnico di Milano. I enjoy testing new AI image and video models (Midjourney, ComfyUI, PixVerse, Genmo, X-tasy), figuring out how each one behaves, iterating on prompts, and turning ideas into finished work. So far I have produced 3 complete AI short-drama series end to end—covering character/prop assets, keyframes, image-to-video generation, in-scene UI motion, and final cuts. With a strong visual design background across branding, posters, illustration, and 50+ type designs, I won the National 3rd Prize in Typography at Milan Design Week 2024 and contributed to a metaverse project at Tsinghua University. Fluent in English (TOEFL iBT 100 / CEFR C1), comfortable with remote collaboration, and available on weekdays.',
   tagline:
     '专注视觉设计、动态界面与 AI 影像叙事。将传统平面构图、电影光影与生成式工作流结合，创造克制而有记忆点的视觉作品。',
   statement:
@@ -768,7 +768,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     org: 'CHEN Studio (Freelance)',
     orgEn: 'CHEN Studio (Freelance)',
     description:
-      '负责品牌视觉全案、海报版式、插画及 AI 短剧全流程视觉制作，涵盖角色三视图/道具/材质资产库搭建、关键帧构图控制、图生视频、内嵌 UI 动效合成与 FFmpeg 交付。',
+      '独立做出来了 3 部完整的 AI 短剧剧集。平时会长期试玩各种新的 AI 生图、生视频模型，自己拆解分镜、做角色/道具设定图和关键帧、反复调提示词抽卡筛选、做视频生成和内嵌 UI 动效，最后剪辑转码出片。同时也会接品牌全案、海报版式和插画项目。',
   },
   {
     period: '2024.07',
@@ -777,7 +777,7 @@ export const EXPERIENCE: ExperienceItem[] = [
     org: '清华大学美术学院艺术科技创新基地（编号 YKTB2024139）',
     orgEn: 'Tsinghua University Art & Technology Innozone (ID: YKTB2024139)',
     description:
-      '参与清华大学美术学院艺术科技创新基地元宇宙人才区块计划，协作完成《数字星空下的创新科普》相关内容与视觉输出。',
+      '跟着团队一起完成了《数字星空下的创新科普》相关内容和视觉制作。',
     certificateImage: '/works/certificates/tsinghua-metaverse-2024.jpg',
   },
 ];
@@ -790,7 +790,7 @@ export const AWARDS: ExperienceItem[] = [
     org: '中国高校设计学科师生优秀作品展',
     orgEn: 'China Collegiate Design Exhibition',
     description:
-      '作品《画栋——字体设计》获 2024 米兰设计周中国高校设计学科师生优秀作品展全国决赛三等奖（非命题赛场 · 图片类）。',
+      '《画栋——字体设计》拿到全国决赛三等奖（非命题赛场 · 图片类）。',
     certificateImage: '/works/certificates/milan-design-week-2024.jpg',
   },
 ];
@@ -803,7 +803,7 @@ export const EDUCATION: ExperienceItem[] = [
     org: '米兰理工大学（POLIMI）',
     orgEn: 'Politecnico di Milano (POLIMI)',
     description:
-      '聚焦几何构图、图形转译、摄影构图网格（三分法）、视觉叙事以及建筑与设计史研究。',
+      '在米兰读设计本科，平时练得最多的是构图、图形转译、视觉叙事和配色判断。',
   },
 ];
 
@@ -829,33 +829,33 @@ export const LANGUAGES: ExperienceItem[] = [
 
 export const CAPABILITIES = [
   {
-    title: 'AI 影像与视频创作',
+    title: 'AI 模型与内容制作',
     items: [
-      '分镜脚本与镜头语言设计',
-      '角色 / 场景一致性资产管理',
-      'X-tasy / Midjourney / ComfyUI',
+      '独立做完 3 部完整 AI 短剧剧集',
+      '新模型实测、提示词迭代与抽卡筛选',
+      '角色 / 场景 / 道具一致性把控',
+      'Midjourney / ComfyUI / X-tasy',
       'PixVerse / Genmo / 图生视频',
-      '剪辑与转码交付（FFmpeg）',
     ],
   },
   {
-    title: '视觉与动态设计',
+    title: '审美与视觉设计',
     items: [
-      '短剧内嵌移动端 UI 与动效设计',
-      'TouchDesigner 实时动态海报',
-      '极简网站与作品集 UI 设计',
-      '瑞士网格排版与摄影构图分析',
-      '概念道具与织物材质视觉研究',
+      '构图、色彩与光影影调判断',
+      '品牌全案、海报、画册与插画',
+      '原创字体设计（52+ 件作品）',
+      '短剧内嵌 UI 与动态海报设计',
+      '海外参考复现、改编与再创作',
     ],
   },
   {
-    title: '工具与工作流',
+    title: '工具与协作',
     items: [
       'Illustrator / Photoshop / Lightroom',
       'TouchDesigner / Processing',
-      'React / Vite / TypeScript',
-      'FFmpeg 批量转码与抽帧验收',
-      'AI 自动化批量出图工作流',
+      'FFmpeg 剪辑转码与抽帧验收',
+      '英文阅读与远程协作（TOEFL 100）',
+      '工作日均可实习，上手快、爱自学',
     ],
   },
 ];

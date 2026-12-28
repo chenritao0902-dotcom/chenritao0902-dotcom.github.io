@@ -3,9 +3,9 @@ import { AWARDS, CAPABILITIES, EDUCATION, EXPERIENCE, LANGUAGES } from '../data/
 import { useLanguage } from '../lib/i18n';
 
 const CAP_TITLE_EN: Record<string, string> = {
-  'AI 影像与视频创作': 'AI Film & Video',
-  '视觉与动态设计': 'Visual & Motion Design',
-  '工具与工作流': 'Tools & Workflow',
+  'AI 模型与内容制作': 'AI Models & Content',
+  '审美与视觉设计': 'Visual & Aesthetic Design',
+  '工具与协作': 'Tools & Collaboration',
 };
 
 export function ResumeSection() {
