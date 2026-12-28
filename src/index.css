@@ -1816,33 +1816,132 @@ section[id] {
 
 /* ==================== PRINT RESUME ==================== */
 @media print {
+  @page {
+    margin: 14mm 16mm;
+  }
   .navbar,
   .hero-tags,
   .gallery-section,
+  .drama-section,
   .no-print,
-  .toast {
+  .toast,
+  .modal-backdrop,
+  .os-drop-overlay,
+  .footer {
     display: none !important;
   }
   body {
     background: #ffffff;
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .container {
+    max-width: 100%;
+    padding: 0;
   }
   .hero {
-    padding: 24px 0;
+    padding: 0 0 16px;
     text-align: left;
+    border-bottom: 1.5px solid #131313;
+  }
+  .hero-eyebrow {
+    margin-bottom: 6px;
+    font-size: 10px;
   }
   .hero-wordmark {
-    font-size: 48px;
+    font-size: 36px;
+    margin-bottom: 6px;
   }
   .hero-tagline {
-    margin: 8px 0 16px;
+    margin: 0 0 12px;
+    font-size: 12px;
   }
   .hero-stats {
     justify-content: flex-start;
+    gap: 28px;
     margin-bottom: 0;
   }
-  .resume-section,
+  .stat-number {
+    font-size: 20px;
+  }
+  .stat-label {
+    font-size: 9px;
+  }
+  .resume-section {
+    padding: 18px 0 8px;
+    border-top: none;
+  }
+  .section-header {
+    margin-bottom: 16px;
+  }
+  .section-kicker {
+    font-size: 9px;
+    margin-bottom: 4px;
+  }
+  .section-title {
+    font-size: 20px;
+  }
+  .resume-grid {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 20px;
+    padding: 14px 0;
+    break-inside: avoid;
+  }
+  .timeline-row {
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 14px;
+    padding: 8px 0;
+  }
+  .timeline-period,
+  .timeline-org {
+    font-size: 10.5px;
+  }
+  .timeline-role {
+    font-size: 12.5px;
+    margin-bottom: 2px;
+  }
+  .timeline-desc {
+    font-size: 10.5px;
+    line-height: 1.5;
+    margin-top: 3px;
+  }
+  .capabilities-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .capability-col h4 {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  .capability-col ul {
+    gap: 3px;
+    font-size: 10px;
+  }
   .about-section {
-    padding: 28px 0;
+    padding: 16px 0 0;
     background: #ffffff !important;
+    border-top: 1px solid #e6e6e6;
+    break-inside: avoid;
+  }
+  .about-grid {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 20px;
+  }
+  .about-sub {
+    font-size: 10.5px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 10px;
+  }
+  .contact-actions {
+    gap: 8px;
+  }
+  .contact-actions .btn-pill-dark {
+    background: transparent !important;
+    color: #131313 !important;
+    padding: 0 !important;
+    font-size: 11px !important;
+  }
+  .contact-actions .btn-pill-outline {
+    display: none !important;
   }
 }
